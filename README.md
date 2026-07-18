@@ -50,4 +50,4 @@ The most active sponsor (Pfizer, 40 trials) converts 52.5% of trials into succes
 
 ## Tools used
 
-MySQL (via DBeaver)
+MySQL and SQLite (via DBeaver)
