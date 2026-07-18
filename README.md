@@ -1,6 +1,6 @@
 # Global Pharma & Biotech Analysis (2010-2026)
 
-A SQL analysis of the global pharma and biotech industry, using two datasets: 599 clinical trial outcomes and 1,208 biotech funding deals from 2009-2026, covering the GLP-1 boom, the COVID vaccine era, and the rise of gene therapy.
+A SQL analysis of the global pharma and biotech industry, using two datasets: 599 clinical trial outcomes and 1,208 biotech funding deals from 2010-2026, covering the GLP-1 boom, the COVID vaccine era, and the rise of gene therapy.
 
 Built as a hands-on project to practice writing real analytical SQL: aggregations, grouping, and a multi-table join.
 
@@ -27,7 +27,7 @@ Sourced from a public Kaggle dataset ("Global Healthcare & Pharma 2010-2026"), a
 ## Key findings
 
 **Oncology gets the most investment and has the weakest odds.**
-It's 30% of all trials (180 of 600) but has the lowest success rate of any therapy area (35%) and the only strongly negative average stock impact (-4.8%). Cardiovascular and respiratory trials are less common but succeed 78-80% of the time.
+It's 30% of all trials (180 of 599) but has the lowest success rate of any therapy area (35%) and the only strongly negative average stock impact (-4.8%). Cardiovascular and respiratory trials are less common but succeed 78-80% of the time.
 
 **Trial volume doesn't predict trial quality.**
 The most active sponsor (Pfizer, 40 trials) converts 52.5% of trials into successes. AstraZeneca and Takeda run fewer trials but hit 61-63% — more selective, not just bigger.
