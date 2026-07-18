@@ -1,6 +1,6 @@
 # Global Pharma & Biotech (2010-2026): a quick analysis
 
-*Built with SQL over two clinical trial and biotech funding datasets (600 trials, 1,209 deals, 2010-2026).*
+*Built with SQL over two clinical trial and biotech funding datasets (599 trials, 1,208 deals, 2010-2026).*
 
 ## What I looked at
 1. Which therapy areas have the highest clinical trial success rates
